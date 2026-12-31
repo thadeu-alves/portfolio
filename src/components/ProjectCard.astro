@@ -180,6 +180,28 @@ const { title, link, description, image, tags = [] } = Astro.props;
     color: white;
   }
 
+  /* Três colunas: a imagem acompanha a coluna e fica alinhada entre os cards */
+  @media (min-width: 901px) {
+    .proj {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .proj-tags {
+      margin-top: 0;
+    }
+
+    .proj > a {
+      margin-top: auto;
+    }
+
+    .proj-img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+    }
+  }
+
   @media (max-width: 480px) {
     .text {
       position: static;
